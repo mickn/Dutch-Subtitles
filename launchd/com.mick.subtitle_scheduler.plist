@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.mick.subtitle_scheduler</string>
+
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Users/mick/Projects/dutch-subtitles/.venv/bin/python3</string>
+		<string>/Users/mick/Projects/dutch-subtitles/subtitle_scheduler.py</string>
+		<string>--log-file</string>
+		<string>/Users/mick/Library/Logs/subtitle_scheduler.worker.log</string>
+		<string>--interval-seconds</string>
+		<string>300</string>
+		<string>--</string>
+		<string>--env</string>
+		<string>/Users/mick/Projects/dutch-subtitles/.env</string>
+	</array>
+
+	<key>WorkingDirectory</key>
+	<string>/Users/mick/Projects/dutch-subtitles</string>
+
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+	</dict>
+
+	<key>StandardOutPath</key>
+	<string>/Users/mick/Library/Logs/subtitle_scheduler.launchd.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/mick/Library/Logs/subtitle_scheduler.launchd.log</string>
+
+	<key>KeepAlive</key>
+	<true/>
+	<key>RunAtLoad</key>
+	<true/>
+</dict>
+</plist>

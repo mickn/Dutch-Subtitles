@@ -1,0 +1,44 @@
+# macOS / Finder
+.DS_Store
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Virtual environments
+.venv/
+.venv_py39/
+venv/
+venv.broken.*/
+venv.broken*/
+env/
+ENV/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# IDE/editor
+.vscode/
+.idea/
+.claude/
+
+# Runtime artifacts
+subtitle_manager.lock
+*.log
+no_subtitle_videos.json
+pkgtemp/
+subgen-data/*
+!subgen-data/.gitkeep
